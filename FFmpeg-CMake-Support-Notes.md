@@ -15,6 +15,6 @@ NASM support in Visual Studio is implemented via Property Pages. `nasm.xml` and 
 
 ## XCode
 
-NASM support in XCode is pending. [This][1] seems to indicate that there is no native support for NASM in XCode generator so custom build rules must be added.
+NASM support in XCode is pending. [This][1] seems to indicate that there is no native support for NASM in XCode generator so custom build rules must be added. So for now CMake XCode generator can be used only with disabling assembly optimisations (which makes the build quite unusable for anything else than debugging) by running `cmake -G Xcode -DDISABLE_ASM=ON <path to top level CMakeLists.txt>`
 
 [1]:https://gitlab.kitware.com/cmake/cmake/-/issues/19014
